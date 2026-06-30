@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899" />
+      <stop offset="100%" stop-color="#7c2d92" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg2)" />
+  <polygon points="-500,500 -460,500 -260,0 -300,0" fill="#ffffff" opacity="0.08" />
+  <polygon points="-430,500 -390,500 -190,0 -230,0" fill="#ffffff" opacity="0.08" />
+  <polygon points="-360,500 -320,500 -120,0 -160,0" fill="#ffffff" opacity="0.08" />
+  <polygon points="-290,500 -250,500 -50,0 -90,0" fill="#ffffff" opacity="0.08" />
+  <polygon points="-220,500 -180,500 20,0 -20,0" fill="#ffffff" opacity="0.08" />
+  <polygon points="-150,500 -110,500 90,0 50,0" fill="#ffffff" opacity="0.08" />
+  <polygon points="-80,500 -40,500 160,0 120,0" fill="#ffffff" opacity="0.08" />
+  <polygon points="-10,500 30,500 230,0 190,0" fill="#ffffff" opacity="0.08" />
+  <polygon points="60,500 100,500 300,0 260,0" fill="#ffffff" opacity="0.08" />
+  <polygon points="130,500 170,500 370,0 330,0" fill="#ffffff" opacity="0.08" />
+  <polygon points="200,500 240,500 440,0 400,0" fill="#ffffff" opacity="0.08" />
+  <polygon points="270,500 310,500 510,0 470,0" fill="#ffffff" opacity="0.08" />
+  <polygon points="340,500 380,500 580,0 540,0" fill="#ffffff" opacity="0.08" />
+  <polygon points="410,500 450,500 650,0 610,0" fill="#ffffff" opacity="0.08" />
+  <polygon points="480,500 520,500 720,0 680,0" fill="#ffffff" opacity="0.08" />
+  <polygon points="550,500 590,500 790,0 750,0" fill="#ffffff" opacity="0.08" />
+  <polygon points="620,500 660,500 860,0 820,0" fill="#ffffff" opacity="0.08" />
+  <polygon points="690,500 730,500 930,0 890,0" fill="#ffffff" opacity="0.08" />
+  <polygon points="760,500 800,500 1000,0 960,0" fill="#ffffff" opacity="0.08" />
+  <polygon points="830,500 870,500 1070,0 1030,0" fill="#ffffff" opacity="0.08" />
+
+</svg>

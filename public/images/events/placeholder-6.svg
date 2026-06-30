@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#4c1d95" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg6)" />
+  <circle cx="40" cy="30" r="14" fill="#ffffff" opacity="0.08" />
+  <circle cx="125" cy="30" r="20" fill="#ffffff" opacity="0.105" />
+  <circle cx="210" cy="30" r="26" fill="#ffffff" opacity="0.13" />
+  <circle cx="295" cy="30" r="14" fill="#ffffff" opacity="0.155" />
+  <circle cx="380" cy="30" r="20" fill="#ffffff" opacity="0.08" />
+  <circle cx="465" cy="30" r="26" fill="#ffffff" opacity="0.105" />
+  <circle cx="550" cy="30" r="14" fill="#ffffff" opacity="0.13" />
+  <circle cx="635" cy="30" r="20" fill="#ffffff" opacity="0.155" />
+  <circle cx="720" cy="30" r="26" fill="#ffffff" opacity="0.08" />
+  <circle cx="805" cy="30" r="14" fill="#ffffff" opacity="0.105" />
+  <circle cx="82" cy="100" r="20" fill="#ffffff" opacity="0.105" />
+  <circle cx="167" cy="100" r="26" fill="#ffffff" opacity="0.13" />
+  <circle cx="252" cy="100" r="14" fill="#ffffff" opacity="0.155" />
+  <circle cx="337" cy="100" r="20" fill="#ffffff" opacity="0.08" />
+  <circle cx="422" cy="100" r="26" fill="#ffffff" opacity="0.105" />
+  <circle cx="507" cy="100" r="14" fill="#ffffff" opacity="0.13" />
+  <circle cx="592" cy="100" r="20" fill="#ffffff" opacity="0.155" />
+  <circle cx="677" cy="100" r="26" fill="#ffffff" opacity="0.08" />
+  <circle cx="762" cy="100" r="14" fill="#ffffff" opacity="0.105" />
+  <circle cx="847" cy="100" r="20" fill="#ffffff" opacity="0.13" />
+  <circle cx="40" cy="170" r="26" fill="#ffffff" opacity="0.13" />
+  <circle cx="125" cy="170" r="14" fill="#ffffff" opacity="0.155" />
+  <circle cx="210" cy="170" r="20" fill="#ffffff" opacity="0.08" />
+  <circle cx="295" cy="170" r="26" fill="#ffffff" opacity="0.105" />
+  <circle cx="380" cy="170" r="14" fill="#ffffff" opacity="0.13" />
+  <circle cx="465" cy="170" r="20" fill="#ffffff" opacity="0.155" />
+  <circle cx="550" cy="170" r="26" fill="#ffffff" opacity="0.08" />
+  <circle cx="635" cy="170" r="14" fill="#ffffff" opacity="0.105" />
+  <circle cx="720" cy="170" r="20" fill="#ffffff" opacity="0.13" />
+  <circle cx="805" cy="170" r="26" fill="#ffffff" opacity="0.155" />
+  <circle cx="82" cy="240" r="14" fill="#ffffff" opacity="0.155" />
+  <circle cx="167" cy="240" r="20" fill="#ffffff" opacity="0.08" />
+  <circle cx="252" cy="240" r="26" fill="#ffffff" opacity="0.105" />
+  <circle cx="337" cy="240" r="14" fill="#ffffff" opacity="0.13" />
+  <circle cx="422" cy="240" r="20" fill="#ffffff" opacity="0.155" />
+  <circle cx="507" cy="240" r="26" fill="#ffffff" opacity="0.08" />
+  <circle cx="592" cy="240" r="14" fill="#ffffff" opacity="0.105" />
+  <circle cx="677" cy="240" r="20" fill="#ffffff" opacity="0.13" />
+  <circle cx="762" cy="240" r="26" fill="#ffffff" opacity="0.155" />
+  <circle cx="847" cy="240" r="14" fill="#ffffff" opacity="0.08" />
+  <circle cx="40" cy="310" r="20" fill="#ffffff" opacity="0.08" />
+  <circle cx="125" cy="310" r="26" fill="#ffffff" opacity="0.105" />
+  <circle cx="210" cy="310" r="14" fill="#ffffff" opacity="0.13" />
+  <circle cx="295" cy="310" r="20" fill="#ffffff" opacity="0.155" />
+  <circle cx="380" cy="310" r="26" fill="#ffffff" opacity="0.08" />
+  <circle cx="465" cy="310" r="14" fill="#ffffff" opacity="0.105" />
+  <circle cx="550" cy="310" r="20" fill="#ffffff" opacity="0.13" />
+  <circle cx="635" cy="310" r="26" fill="#ffffff" opacity="0.155" />
+  <circle cx="720" cy="310" r="14" fill="#ffffff" opacity="0.08" />
+  <circle cx="805" cy="310" r="20" fill="#ffffff" opacity="0.105" />
+  <circle cx="82" cy="380" r="26" fill="#ffffff" opacity="0.105" />
+  <circle cx="167" cy="380" r="14" fill="#ffffff" opacity="0.13" />
+  <circle cx="252" cy="380" r="20" fill="#ffffff" opacity="0.155" />
+  <circle cx="337" cy="380" r="26" fill="#ffffff" opacity="0.08" />
+  <circle cx="422" cy="380" r="14" fill="#ffffff" opacity="0.105" />
+  <circle cx="507" cy="380" r="20" fill="#ffffff" opacity="0.13" />
+  <circle cx="592" cy="380" r="26" fill="#ffffff" opacity="0.155" />
+  <circle cx="677" cy="380" r="14" fill="#ffffff" opacity="0.08" />
+  <circle cx="762" cy="380" r="20" fill="#ffffff" opacity="0.105" />
+  <circle cx="847" cy="380" r="26" fill="#ffffff" opacity="0.13" />
+  <circle cx="40" cy="450" r="14" fill="#ffffff" opacity="0.13" />
+  <circle cx="125" cy="450" r="20" fill="#ffffff" opacity="0.155" />
+  <circle cx="210" cy="450" r="26" fill="#ffffff" opacity="0.08" />
+  <circle cx="295" cy="450" r="14" fill="#ffffff" opacity="0.105" />
+  <circle cx="380" cy="450" r="20" fill="#ffffff" opacity="0.13" />
+  <circle cx="465" cy="450" r="26" fill="#ffffff" opacity="0.155" />
+  <circle cx="550" cy="450" r="14" fill="#ffffff" opacity="0.08" />
+  <circle cx="635" cy="450" r="20" fill="#ffffff" opacity="0.105" />
+  <circle cx="720" cy="450" r="26" fill="#ffffff" opacity="0.13" />
+  <circle cx="805" cy="450" r="14" fill="#ffffff" opacity="0.155" />
+
+</svg>
